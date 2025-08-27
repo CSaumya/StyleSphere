@@ -1,0 +1,164 @@
+nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 16px;
+  box-shadow: 0 1px 3px -2px black;
+  align-items: center;
+}
+
+nav img {
+  height: 50px;
+  width: 150px;
+  cursor: pointer;
+  padding-top: 8px;
+}
+
+.nav-ul ul {
+  display: flex;
+  align-items: center;
+  padding-top: 20px;
+  flex-direction: row;
+  gap: 50px;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-ul ul li {
+  color: blue;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.nav-ul ul li hr {
+  border: none;
+  width: 80%;
+  height: 3px;
+  border-radius: 10px;
+  background: #ff4141;
+}
+
+.nav-login {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.nav-login button {
+  width: 150px;
+  height: 40px;
+  border-radius: 50px;
+  font-size: 15px;
+  border: none;
+  background: rgb(241, 42, 62);
+  color: white;
+  outline: none;
+  cursor: pointer;
+}
+
+.nav-login button:active {
+  background: rgb(211, 97, 109);
+}
+
+.nav-login i {
+  font-size: 1.5rem;
+  color: blue;
+  cursor: pointer;
+}
+
+.nav-cart-count {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -30px;
+  margin-left: -55px;
+  border-radius: 11px;
+  background-color: #ff4141;
+  color: white;
+  font-size: 12px;
+}
+
+.nav-login-icon {
+  display: none;
+}
+
+.navbar-menu-icon {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding-top: 12px;
+}
+
+/* ===== Media Queries ===== */
+
+@media (max-width: 1024px) {
+nav{
+  width: 100%;
+  overflow-x: hidden;
+}
+}
+
+@media (max-width: 768px) {
+nav{
+  width: 100vw;
+  overflow-x: hidden;
+}
+.nav-ul ul {
+  gap: 20px;
+}
+.nav-login button {
+  display: none;
+}
+.nav-login-icon {
+  display: block;
+}
+}
+
+@media (max-width: 428px) {
+  nav{
+    justify-content: space-between;
+  }
+nav img {
+  width: 130px;
+  height: 60px;
+}
+  .nav-ul {
+    display: none;
+  }
+
+  .nav-ul.open {
+    display: block;
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    height: 50vh;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    z-index: 999;
+  }
+
+  .nav-ul.open ul {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    font-size: 1.2rem;
+  }
+
+  .navbar-menu-icon {
+    display: block;
+    font-size: 1.1rem;
+    cursor: pointer;
+  }
+
+  .nav-login {
+    gap: 10px;
+  }
+.nav-cart-count {
+  margin-left: -25px;
+}
+}

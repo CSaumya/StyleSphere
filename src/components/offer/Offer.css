@@ -1,0 +1,115 @@
+.offers{
+    width: 80%;
+    height: 60vh;
+    display: flex;
+    margin: auto;
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    margin-top: 100px;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+}
+
+.offer-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+.offer-left h1{
+    color: #171717;
+    font-size: 80px;
+    font-weight: 600;
+}
+
+.offer-left p{
+    color: #171717;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.offer-left button{
+    width: 280px;
+    height: 70px;
+    border-radius: 35px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+    margin-top: 30px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.offer-right{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-top: 100px;
+}
+
+/* ===== Media Queries ===== */
+
+@media (max-width: 1024px) {
+.offers{
+    padding: 30px;
+}
+.offer-left h1{
+    font-size: 60px;
+}
+.offer-left button{
+    width: 210px;
+}
+.offer-right img{
+    height: 400px;
+}
+}
+
+@media (max-width: 450px) {
+.offer-left{
+    padding-top: 10px;
+}
+.offer-left h1{
+    font-size: 30px;
+}
+.offer-left p{
+    font-size: 14px;
+    margin-top: 20px;
+}
+.offer-left button{
+    width: 120px;
+    height: 50px;
+    font-size: 13px;
+}
+.offer-right img{
+    height: 250px;
+}
+}
+
+@media (max-width: 380px) {
+.offers{
+    margin-top: 40px;
+    padding: 10px 20px;
+    height: 40vh;
+}
+.offer-left{
+    height: 250px;
+}
+.offer-left h1{
+    font-size: 15px;
+}
+.offer-left p{
+    font-size: 10px;
+}
+.offer-left button{
+    width: 100px;
+    font-size: 10px;
+    height: 40px;
+}
+.offer-right img{
+    height: 250px;
+}
+}

@@ -1,0 +1,107 @@
+.news-letter{
+    width: 80%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    gap: 30px;
+    margin-top: 100px;
+}
+
+.news-letter h1{
+    color: #454545;
+    font-size: 55px;
+    font-weight: 600;
+    margin-top: 100px;
+}
+
+.news-letter p{
+    color: #454545;
+    font-size: 20px;
+}
+
+.news-letter div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    width: 730px;
+    height: 50px;
+    border-radius: 80px;
+    border: 1px solid #e3e3e3;
+}
+
+.news-letter input{
+    width: 500px;
+    margin-left: 30px;
+    border: none;
+    outline: none;
+    color: #616161;
+    font-size: 16px;
+}
+
+.news-letter div button{
+    width: 210px;
+    height: 50px;
+    border-radius: 80px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ===== Media Queries ===== */
+
+@media (max-width:768px) {
+.news-letter{
+    height: 400px;
+}
+}
+
+@media (max-width: 450px) {
+.news-letter{
+    padding: 0px 50px;
+    margin-bottom: 80px;
+}
+.news-letter h1{
+    font-size: 30px;
+    margin-top: 20px;
+}
+.news-letter div{
+    width: 300px;
+    margin: 0 auto;
+}
+.news-letter input{
+    margin: 0 auto;
+    padding: 7px;
+    font-size: 13px;
+    border-radius: 1rem;
+}
+.news-letter div button{
+    height: 50px;
+    font-size: 14px;
+}
+}
+
+@media (max-width: 380px) {
+.news-letter{
+    padding: 20px;
+}
+.news-letter div{
+    width: 180px;    
+    margin: 0 auto;
+}
+.news-letter input{
+    padding: 6px;
+    font-size: 10px;
+}
+.news-letter div button{
+    font-size: 12px;
+    padding: 10px;
+}
+}
